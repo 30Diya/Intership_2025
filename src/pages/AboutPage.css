@@ -1,0 +1,141 @@
+/* --- Global ------------------------------------------------------------ */
+.about-fullscreen {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  color: #111;
+  background-color: #fff;
+  overflow-x: hidden;
+}
+
+/* --- Hero -------------------------------------------------------------- */
+.hero-section {
+  background: url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=80')
+    no-repeat center / cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-section h1 {
+  font-size: 4rem;
+  color: #fff;
+  text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.8);
+  letter-spacing: 1px;
+}
+
+/* --- Image Grid -------------------------------------------------------- */
+.image-grid {
+  display: flex;
+  gap: 24px;
+  padding: 56px 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.image-grid img {
+  width: 45%;
+  max-width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+}
+
+/* --- Mission ----------------------------------------------------------- */
+.mission-section {
+  text-align: center;
+  padding: 80px 24px;
+}
+.mission-section h2 {
+  color: #e91e63;           /* Fashion-forward accent */
+  margin-bottom: 24px;
+  font-size: 2.25rem;
+  letter-spacing: 0.5px;
+}
+.mission-section p {
+  max-width: 740px;
+  margin: 0 auto 36px;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+/* --- AI Styling Banner ------------------------------------------------- */
+.adventure-banner {
+  background: url('https://plus.unsplash.com/premium_photo-1723824189524-cb1b68067e44?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDR8fHxlbnwwfHx8fHw%3D')
+    no-repeat center / cover;
+  padding: 96px 24px;
+  color: #fff;
+  text-align: center;
+}
+.adventure-banner h2 {
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+  letter-spacing: 0.5px;
+}
+.adventure-banner p {
+  font-size: 1.125rem;
+  max-width: 760px;
+  margin: 24px auto;
+  line-height: 1.7;
+}
+
+/* --- Testimonials ------------------------------------------------------ */
+.testimonials {
+  padding: 80px 24px;
+  text-align: center;
+}
+.testimonial-cards {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+.card {
+  width: 300px;
+  background: #fafafa;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+.card p {
+  font-style: italic;
+  line-height: 1.6;
+}
+.card h4 {
+  margin-top: 16px;
+  color: #e91e63;
+}
+
+/* --- Gallery ----------------------------------------------------------- */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 56px 24px;
+  gap: 18px;
+}
+.gallery img {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* --- Reusable Button --------------------------------------------------- */
+button {
+  padding: 14px 36px;
+  background-color: #111;           /* Chic black button */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+button:hover {
+  background-color: #333;
+  transform: translateY(-2px);
+}
+button:active {
+  transform: translateY(0);
+}
